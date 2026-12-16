@@ -13,6 +13,8 @@ The detailed steps are in `App 1 Sunday Setup KSM (English).md` and `App 2 KSM t
 
 ## One-time setup on the church Mac
 
+For the full step-by-step setup and a test plan, see `Church Mac setup and test (English).md`.
+
 Risk: `config/Secrets.swift` holds the stream keys. Never commit it, and never share it. `.gitignore` already excludes it.
 
 1. Install the Command Line Tools: `xcode-select --install`
