@@ -1,0 +1,9 @@
+# Secrets: never commit
+config/Secrets.swift
+stream-key.txt
+*.key.txt
+
+# Build output
+build/
+
+.DS_Store
